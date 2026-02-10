@@ -6,7 +6,7 @@ import Portfolio from './Component/portfolio/Portfolio'
 import StartPoint from './Component/Start/StartPoint'
 import "./index.css"
 import NotFound from './Component/NotFound/NotFound'
-import Layout from './Component/LayOut/LayOut'
+import Layout from './Component/Layout/Layout.jsx'
 
 let routs = createBrowserRouter([
   {path: "/", element: <Layout />,children:[
